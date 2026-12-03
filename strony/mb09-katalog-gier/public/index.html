@@ -1,14 +1,55 @@
 <!DOCTYPE html>
 <html lang="pl">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Klub gier planszowych - katalog</title>
     <link rel="stylesheet" href="/bootstrap/css/bootstrap.min.css">
 </head>
+
 <body>
-    <h1 class="container my-4">Klub gier planszowych</h1>
+    <nav class="navbar navbar-expand-lg bg-body-tertiary border-bottom" data-bs-theme="dark">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="/">Klub gier</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div id="menu" class="collapse navbar-collapse">
+            <ul class="navbar-nav">
+                <li class="nav-item" data-bs-theme="dark"><a class="nav-link active" href="#katalog">Katalog</a></li>
+                <li class="nav-item" data-bs-theme="dark"><a class="nav-link active" href="#kategorie">Kategorie</a></li>
+                <li class="nav-item" data-bs-theme="dark"><a class="nav-link active" href="#kontakt">Kotakt</a></li>
+            </ul>
+            </div>
+        </div>
+    </nav>
+    <main class="container my-4">
+        <div class="alert alert-info alert-dismissible fade show" role="alert">
+            W katalogu jest <strong>6 gier</strong>. Kliknij <em>Szczegóły, żeby zoabczyć opis.</em>
+            <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+        </div>
+
+        <div class="row g-4">
+            <aside class="col-12 col-lg-3" id="kategorie">
+                <h2 class="h5 mb-3">Kategorie</h2>
+                <div class="list-group">
+                    <a href="#" class="list-group-item list-group-item-action active d-flex justify-content-between aling-items-center">Wszystkie <span class="badge text-bg-light rounded-pill">6</span></a>
+                    <a href="#" class="list-group-item list-group-item-action d-flex justify-content-between aling-items-center">Startegiczne <span class="badge text-bg-primary rounded-pill">3</span></a>
+                    <a href="#" class="list-group-item list-group-item-action d-flex justify-content-between aling-items-center">Rodzinne <span class="badge text-bg-primary rounded-pill">2</span></a>
+                    <a href="#" class="list-group-item list-group-item-action d-flex justify-content-between aling-items-center">Imprezowe <span class="badge text-bg-primary rounded-pill">1</span></a>
+                </div>
+            </aside>
+            <section class="col-12 col-lg-9" id="Katalog">
+                <h2 class="h5 mb-3">Gry w kolekcji</h2>
+            </section>
+        </div>
+    </main>
+    <footer class="bg-dark text-white py-4 mt-5 text-center" id="kontakt">
+        <div class="container">Klub gier planszowych sala 12 klub@szkola.pl</div>
+    </footer>
     <script src="/bootstrap/js/bootstrap.bundle.min.js"></script>
     <script src="skrypt.js"></script>
 </body>
+
 </html>
